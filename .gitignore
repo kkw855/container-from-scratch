@@ -1,0 +1,10 @@
+# GoLand / JetBrains IDE
+.idea/
+*.iml
+
+# Compiled binaries
+/mycontainer
+/bin/
+
+# macOS
+.DS_Store
